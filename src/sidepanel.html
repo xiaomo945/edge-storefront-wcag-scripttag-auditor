@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Storefront WCAG &amp; ScriptTag Auditor</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: #0a111f; color: #e8effa; font-size: 13px; line-height: 1.5; }
+    header { padding: 14px 16px; background: #111c32; border-bottom: 1px solid #243658; display: flex; justify-content: space-between; align-items: center; }
+    h1 { margin: 0; font-size: 15px; }
+    .badge { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; background: rgba(52, 211, 153, 0.16); color: #34d399; }
+    main { padding: 14px 16px; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    button { border: 0; border-radius: 6px; padding: 8px 12px; font-weight: 700; cursor: pointer; background: #34d399; color: #052014; font-size: 12px; }
+    button.sec { background: #172542; color: #dce7fa; border: 1px solid #293e66; }
+    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+    .kpi { background: #121e36; border: 1px solid #243658; border-radius: 8px; padding: 9px; }
+    .kpi .v { font-size: 17px; font-weight: 700; }
+    .list { max-height: 360px; overflow-y: auto; border: 1px solid #243658; border-radius: 8px; padding: 10px; background: #0f182c; margin-bottom: 12px; }
+    .item { padding: 7px 0; border-bottom: 1px solid #1e2d4a; }
+    .item:last-child { border-bottom: 0; }
+    input[type="password"] { width: 100%; background: #132038; color: #e8effa; border: 1px solid #293e66; border-radius: 6px; padding: 7px 9px; margin-bottom: 8px; box-sizing: border-box; }
+    .note { font-size: 11px; color: #93a7c8; }
+    a { color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Storefront WCAG 2.2 &amp; ScriptTag Side Panel</h1>
+    <span class="badge" id="tierBadge">FREE</span>
+  </header>
+  <main>
+    <div class="row">
+      <button id="auditTabBtn">Audit Active Tab DOM</button>
+      <button class="sec" id="exportMdBtn">Pro: Export Markdown Report</button>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="list" id="findingsList">Open any storefront tab and click "Audit Active Tab DOM" to detect WCAG 2.2 issues and Shopify March-2027 orphan ScriptTag bloat.</div>
+    <div style="border-top:1px solid #243658;padding-top:10px;">
+      <input type="password" id="licenseInput" placeholder="Enter SF1 ($29) or BP1 ($149) offline key..." />
+      <div class="row">
+        <button class="sec" id="activateBtn">Activate Key</button>
+        <a id="buyLink" href="https://www.creem.io/product/prod_6gtRYAOMwmIxH80b8edzJd" target="_blank" rel="noreferrer">Get Pro ($29 SF1)</a>
+      </div>
+      <div class="note" id="licenseStatus">Free single-page DOM check active. Pro ($29 SF1 / $149 BP1) unlocks full Markdown/JSON export. Static engineering helper only.</div>
+    </div>
+  </main>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>
