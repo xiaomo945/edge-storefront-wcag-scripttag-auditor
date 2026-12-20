@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Synthetic storefront section</title>
+<style>
+  body { font: 1rem/1.55 system-ui, sans-serif; color: #1b2635; background: #fff; margin: 2rem; }
+  main { max-width: 36rem; }
+  summary, a { cursor: pointer; }
+  a { color: #174c83; }
+  :where(summary, a):focus-visible { outline: 3px solid #174c83; outline-offset: 4px; }
+  .skip:focus { position: static; width: auto; height: auto; }
+  .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+<a class="skip" href="#main">Skip to product information</a>
+<main id="main" tabindex="-1">
+  <h1>Trail mug</h1>
+  <p>Demo product. No checkout or customer data.</p>
+  <details>
+    <summary>Delivery and returns</summary>
+    <p>Orders from this example are never processed.</p>
+  </details>
+  <p><a href="#details">View product details</a></p>
+  <section id="details" aria-labelledby="details-heading">
+    <h2 id="details-heading">Product details</h2>
+    <p>Stainless steel. 350 mL capacity.</p>
+  </section>
+</main>
+</html>
