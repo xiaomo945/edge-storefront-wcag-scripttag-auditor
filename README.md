@@ -9,4 +9,6 @@ Lightweight zero-background-bloat Edge MV3 Side Panel & Popup extension for e-co
 - **March-2027 Shopify Orphan ScriptTag Detector (Free)**: Flags legacy CDN scripts left behind by uninstalled apps (`Judge.me`, `Loox`, `Klaviyo`, `Privy`, `Yotpo`, `Omnisend`, `Hextom`, `PushOwl`) and synchronous render-blocking `<head>` scripts lacking `async`/`defer`.
 - **Pro Remediation Export (`SF1 $29` / `BP1 $149` Offline Ed25519)**: Unlocks downloadable Markdown remediation & cleanup checklists verified locally via WebCrypto Ed25519 (`prod_6gtRYAOMwmIxH80b8edzJd`).
 
+**Planning an app-embed cutover?** See the [synthetic migration acceptance report](examples/shopify-app-embed-cutover-report.md) for how to record a clean replacement, overlapping scripts, missing evidence and repeated activation. Start with one theme and two representative shopper actions.
+
 Disclaimer: Static engineering self-audit utility only; does not constitute formal legal or accessibility certification.
