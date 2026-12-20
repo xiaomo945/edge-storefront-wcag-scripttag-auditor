@@ -3,7 +3,7 @@
 Lightweight zero-background-bloat Edge MV3 Side Panel & Popup extension for e-commerce operators and frontend teams:
 
 - **SF1 extension license · $29 one-time:** [Unlock the Edge extension's remediation export](https://www.creem.io/product/prod_6gtRYAOMwmIxH80b8edzJd).
-- **OD1 custom theme diff · $249 one-time:** [View fixed-scope checkout](https://www.creem.io/product/prod_OQNEmEEhztnCEnPstrM0f). This is the 48-hour overlay-to-native accessibility engineering diff for one store, with Liquid and CSS guidance. It is separate from the free cutover report example.
+- **OD1 custom theme diff · $249 one-time:** [View fixed-scope checkout](https://www.creem.io/product/prod_OQNEmEEhztnCEnPstrM0f). This is the 48-hour overlay-to-native accessibility engineering diff for one store, with Liquid and CSS guidance. It is separate from the free cutover report example. See the [keyboard-tested synthetic storefront section](examples/od1-synthetic-section.html) for an example of a skip link, visible focus and native disclosure.
 - [BP1 all-access option](https://tryouraitools.com/kit/) lists the included products and scope.
 - **Free Zero-Upload Browser Tools & Walkthrough**: [Shopify EAA WCAG 2.2 AA & EU GPSR Self-Check](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [All Compliance Kits](https://tryouraitools.com/kit/) · [📺 30s Demo Video (`MP4`)](https://github.com/xiaomo945/eaa-wcag-source-linter/releases/download/v1.0.0/B2B_Short_02_Shopify_EAA_WCAG_1080x1920_60fps.mp4)
 
