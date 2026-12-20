@@ -2,7 +2,9 @@
 
 Lightweight zero-background-bloat Edge MV3 Side Panel & Popup extension for e-commerce operators and frontend teams:
 
-- **Pro Remediation & Done-For-You 48h Service (`SF1 $29` / `BP1 $149` / `OD1 $249`)**: [Buy SF1 Pro License via Creem ($29)](https://www.creem.io/product/prod_6gtRYAOMwmIxH80b8edzJd) · [BP1 All-Access B2B Suite ($149)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [OD1 Fixed-Scope 48h Storefront Remediation ($249)](https://www.creem.io/product/prod_OQNEmEEhztnCEnPstrM0f)
+- **SF1 extension license · $29 one-time:** [Unlock the Edge extension's remediation export](https://www.creem.io/product/prod_6gtRYAOMwmIxH80b8edzJd).
+- **OD1 custom theme diff · $249 one-time:** [View fixed-scope checkout](https://www.creem.io/product/prod_OQNEmEEhztnCEnPstrM0f). This is the 48-hour overlay-to-native accessibility engineering diff for one store, with Liquid and CSS guidance. It is separate from the free cutover report example.
+- [BP1 all-access option](https://tryouraitools.com/kit/) lists the included products and scope.
 - **Free Zero-Upload Browser Tools & Walkthrough**: [Shopify EAA WCAG 2.2 AA & EU GPSR Self-Check](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [All Compliance Kits](https://tryouraitools.com/kit/) · [📺 30s Demo Video (`MP4`)](https://github.com/xiaomo945/eaa-wcag-source-linter/releases/download/v1.0.0/B2B_Short_02_Shopify_EAA_WCAG_1080x1920_60fps.mp4)
 
 - **Live Storefront WCAG 2.2 Audit (Free)**: Scans active tab DOM via on-demand Manifest V3 least-privilege permissions (`activeTab`, `scripting`, `storage`, `sidePanel` — local license state & side panel display only, zero broad host permissions, zero external uploads) for missing image `alt`, unlabeled inputs, non-semantic clickable `div`/`span`, icon-only buttons lacking `aria-label`, skipped heading order, missing `<main>` landmark, and deceptive overlay scripts (`userway`, `accessibe`, `equalweb`).
