@@ -17,5 +17,6 @@ Lightweight zero-background-bloat Edge MV3 Side Panel & Popup extension for e-co
 
 - **WCAG Overlay Risk & Zero-CLS GPC Speed Checker**: https://tryouraitools.com/tools/wcag-overlay-risk-gpc-speed-checker/ (client-side HTML/overlay & 2027 California AB 566 Sec-GPC check)
 - **Public 2027 Zero-Upload Toolkit Gist**: https://gist.github.com/xiaomo945/5741533cfd8a7bc8ec312853a1c6e551
+- **Free 1-Page 2027 US State Privacy & GPC Compliance Checklist (Gist)**: https://gist.github.com/xiaomo945/db5c193e8767d55c31216ef53f053bac
 
 Disclaimer: Static engineering self-audit utility only; does not constitute formal legal or accessibility certification.
