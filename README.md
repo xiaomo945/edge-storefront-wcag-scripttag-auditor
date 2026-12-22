@@ -19,5 +19,6 @@ Lightweight zero-background-bloat Edge MV3 Side Panel & Popup extension for e-co
 - **Public 2027 Zero-Upload Toolkit Gist**: https://gist.github.com/xiaomo945/5741533cfd8a7bc8ec312853a1c6e551
 - **Free 1-Page 2027 US State Privacy & GPC Compliance Checklist (Gist)**: https://gist.github.com/xiaomo945/db5c193e8767d55c31216ef53f053bac
 - **Free 1-Page 2027 WCAG 2.2 AA & US Global Privacy Control (GPC) 14-Point Quick Audit (Gist)**: https://gist.github.com/xiaomo945/c5a9ceceee9a8b75d47d66891266d3d4
+- **All 10 Free 2027 Compliance & Accessibility Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
 
 Disclaimer: Static engineering self-audit utility only; does not constitute formal legal or accessibility certification.
