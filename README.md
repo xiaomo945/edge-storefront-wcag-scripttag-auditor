@@ -24,5 +24,5 @@ Lightweight zero-background-bloat Edge MV3 Side Panel & Popup extension for e-co
 Disclaimer: Static engineering self-audit utility only; does not constitute formal legal or accessibility certification.
 
 ## Open Research Dataset (Study #09 - Jan 1, 2027 US Privacy & Accessibility Overlay Audit)
-- **100 US Brand `Sec-GPC` & `/.well-known/gpc.json` Benchmark**: 80% omit `/.well-known/gpc.json`, 0% emit `Vary: Sec-GPC`, 4.6x vertical readiness gap, plus 5 major brands running third-party accessibility overlays.
+- **100 US Brand `Sec-GPC` & `/.well-known/gpc.json` Benchmark**: 80% omit `/.well-known/gpc.json`, 0% emit `Vary: Sec-GPC`, 5.0x vertical readiness gap, plus 5 major brands running third-party accessibility overlays.
 - **Open Dataset & Charts (Public Gist + 100-Row Raw CSV)**: https://gist.github.com/xiaomo945/f9f5dbbf12c6540259ae68f24b4d5888
